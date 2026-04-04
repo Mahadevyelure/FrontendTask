@@ -1,0 +1,26 @@
+.drawer-slide {
+  animation: slide-in 240ms ease forwards;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(20%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Subtle scrollbar for drawer */
+.drawer-slide::-webkit-scrollbar {
+  width: 8px;
+}
+.drawer-slide::-webkit-scrollbar-thumb {
+  background: rgba(79, 70, 229, 0.35);
+  border-radius: 999px;
+}
+.drawer-slide::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.04);
+}
